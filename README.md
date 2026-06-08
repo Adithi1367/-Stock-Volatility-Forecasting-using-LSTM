@@ -1,4 +1,4 @@
-# 📈 Stock Volatility Forecasting using LSTM (TensorFlow)
+#  Stock Volatility Forecasting using LSTM (TensorFlow)
 
 ## Overview
 
